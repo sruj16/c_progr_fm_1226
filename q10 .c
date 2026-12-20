@@ -8,6 +8,12 @@ int main()
     printf("Enter rows and columns: ");
     scanf("%d %d", &r, &c);
 
+    if (r <= 0 || c <= 0 || r > 10 || c > 10)
+{
+    printf("Invalid dimensions.\n");
+    return 1;
+}
+
     printf("Enter matrix elements:\n");
 
     for (int i=0; i<r; i++)
@@ -17,6 +23,8 @@ int main()
             scanf("%d", &a[i][j]);
         }
     }
+
+
 
     
     for (int i=0; i<r; i++)

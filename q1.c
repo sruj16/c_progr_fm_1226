@@ -31,7 +31,7 @@ int main()
     
     for (int i=1;i<=total;i++)
     {
-        if (total%i==2)
+        if (total%i==0)
         count++;
 
         else

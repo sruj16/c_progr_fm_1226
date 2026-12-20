@@ -4,7 +4,7 @@ int main()
 {
     FILE *file;            
     char filename[100];    
-    char ch;               
+    int ch;               
 
     int characters = 0;
     int words = 0;

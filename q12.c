@@ -15,6 +15,12 @@ int main()
 
     printf("Enter number of products: ");
     scanf("%d", &n);
+    
+    if (n != 1 || n <= 0 || n > 100)
+{
+    printf("Invalid number of products.\n");
+    return 1;
+}
 
     struct Product p[n];
 
